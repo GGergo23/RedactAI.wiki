@@ -15,7 +15,13 @@ When processing is complete, you will be taken to the review screen. Here, you h
 * **Manual Adjustment:** Draw new boxes or resize existing ones to ensure all confidential data is completely covered.
 
 ### 4. Secure Export
-Once you are satisfied with the review, navigate to the export page. Choose your preferred output format and destination folder. The final, scrubbed image will be saved securely to your local machine.
+Once you are satisfied with the review, click **Export**. When you export a redacted image, RedactAI saves it automatically to your default export folder. By default, this folder is:
+
+`~/Pictures/RedactAI`
+
+The exported file keeps the same name as the original image, with `_redacted` added to the filename. For example, if your source image is `document.png`, the exported file will be saved as `document_redacted.png`.
+
+You can find your exported images in that folder after the export completes.
 
 ---
 **Next up:** Learn more about the specific file types you can process in our [Supported Formats](Supported-Formats) guide.
