@@ -17,5 +17,3 @@ When you are satisfied with the redactions across your files, proceed to the Exp
 * Click **Export** to save the entire batch. 
 * All files will be automatically saved to your default export folder (`~/Pictures/RedactAI`), with `_redacted` appended to each original filename.
 
----
-**Next up:** Learn how to fine-tune the AI's sensitivity in our [Adjusting AI Thresholds](Adjusting-AI-Thresholds) guide.
