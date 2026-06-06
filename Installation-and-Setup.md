@@ -2,14 +2,18 @@
 
 RedactAI is built to run entirely locally on your machine, ensuring maximum privacy for your sensitive documents. 
 
+### Supported Platforms
+Official release artifacts are available for:
+* **Windows** 
+* **macOS** 
+---
+
 ## Prerequisites (Important)
 Before running RedactAI, you must install **Tesseract OCR** on your system. The application relies on this engine to accurately detect and extract text from your images. 
 
 * **Windows:** Download and run the latest [Tesseract installer for Windows](https://github.com/UB-Mannheim/tesseract/wiki).
 * **macOS:** The easiest way to install Tesseract is via Homebrew. Open your terminal and run: 
   `brew install tesseract`
-
-*(Note: You do not need to install Python if you are using the standard release downloads below. The application comes pre-packaged with everything else it needs.)*
 
 ---
 
