@@ -29,6 +29,6 @@ Once Tesseract is installed, you can download and run the pre-built application.
    * **macOS:** Extract the `.tar.gz` file. 
      * **Important macOS Step:** Because the app is not signed through the Apple Developer program, macOS will put it in "quarantine" and say the file is damaged or cannot be opened. To fix this, open your Terminal and remove the quarantine flag by running:
        ```bash
-       xattr -cr /path/to/your/extracted/RedactAI_executable
+       xattr -cr /path/to/your/extracted/redact_ai
        ```
        *(Make sure to replace the path above with the actual location of your downloaded file). Once run, you can double-click the executable to launch the app normally.*
