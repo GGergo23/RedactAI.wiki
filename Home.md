@@ -16,5 +16,3 @@ Use the sidebar on the right to find exactly what you need:
 * **[Installation & Setup](Installation-and-Setup):** Download the official release artifacts for Windows, macOS, or Linux, or find instructions on how to build the project from source using `uv`.
 * **[Quickstart Guide](Quickstart-Guide):** A fast tutorial on dropping in files, reviewing the AI's detection, and securely exporting your images.
 * **[Supported Formats](Supported-Formats):** Details on which file types are accepted by the application.
-
----
