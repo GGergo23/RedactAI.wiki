@@ -6,7 +6,7 @@ Getting your first document securely redacted takes just a few seconds. Follow t
 Open the application. You will see a designated drop area on the main screen. Simply drag and drop your image file(s) directly into this zone to begin.
 
 ### 2. Automatic Detection
-Once your file is dropped, RedactAI instantly begins processing. You can monitor the progress in the detection view. The AI engine works entirely locally to scan the image for sensitive information, such as names, addresses, or financial data.
+Once your file is dropped, RedactAI instantly begins processing. You can monitor the progress in the detection view. The AI engine works entirely locally to scan the image for sensitive information, such as faces, names, license plate, addresses and etc.
 
 ### 3. Review & Refine
 When processing is complete, you will be taken to the review screen. Here, you have full control over the final output before anything is saved:
