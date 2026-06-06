@@ -4,7 +4,9 @@ RedactAI is built to run entirely locally on your machine, ensuring maximum priv
 
 ### Supported Platforms
 Official release artifacts are available for:
-* **Windows** * **macOS** ---
+* **Windows** 
+* **macOS** 
+---
 
 ## Installation Guide
 To get started, simply download the pre-built release artifact for your system. These downloads include the application and all required AI models, meaning no installation wizards or command-line setups are required.
